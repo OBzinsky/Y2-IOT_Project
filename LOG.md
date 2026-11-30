@@ -18,5 +18,10 @@ Week 11:
 
 
 Week 12:
-part 1:
+- Part 1:
+  - Created and setup a ThingSpeak account and channel for the later.
+  - Updated the Webpage and added Humidity (percentage %) & Water Level (Centimeter cm) readings to the table
+  - Created a separate LCD file and began working and showing the Water Level reading on it.
+
+- Part 2: 
 
