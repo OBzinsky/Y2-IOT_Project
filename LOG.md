@@ -15,3 +15,8 @@ Week 11:
 - combined the files into 1 folder 
 - worked on integrating all the files starting from the base & water level sensor
 - water level sensor integrated minus webpage data relay   
+
+
+Week 12:
+part 1:
+
