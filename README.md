@@ -14,3 +14,6 @@ water atomizer
 Parts:
 2x16 LCD screen
 ESP32
+
+
+The Progress for each week is being tracked in the LOG.md File
