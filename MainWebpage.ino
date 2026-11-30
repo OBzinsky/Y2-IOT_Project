@@ -69,7 +69,7 @@ String getHumidity() {
 
 
 void handleRoot() {
-  String message = homePagePart1 + getTemp() + homePagePart2;
+  String message = homePagePart1 + getTemp() + homePagePart2 + getHumidity() + homePagePart3 + getWaterLevel() + homePagePart4;
   server.send(200, "text/html", message);
 }
 
