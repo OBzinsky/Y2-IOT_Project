@@ -1,3 +1,9 @@
+Smart Water Humidifier
+
+sensors are split across different files an called via a function within the main webpage (except for the dht11 which is embedded within the main webpage code)
+
+include thingspeak
+
 gnd to gnd
 
 vcc to 3v3
