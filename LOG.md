@@ -1,15 +1,15 @@
-Week 9:
+Week 8:
 - water atomizer sensor arrived
 - Created the base ESP32 Wi-Fi Webpage & got it working
 
-Week 10:
+Week 9:
 
 - LCD screen part arrived
 - created the individual files for each sensor in their own .ino files
 - tested all sensors and parts individually
 - initially tried merging all code into 1 file but scrapped the task due to several problems 
 
-Week 11:
+Week 10:
 
 - created the Github repository
 - combined the files into 1 folder 
@@ -17,7 +17,7 @@ Week 11:
 - water level sensor integrated minus webpage data relay   
 
 
-Week 12:
+Week 11:
 - Part 1:
   - Created and setup a ThingSpeak account and channel for the later.
   - Updated the Webpage and added Humidity (percentage %) & Water Level (Centimeter cm) readings to the table
