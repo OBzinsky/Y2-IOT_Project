@@ -16,4 +16,4 @@ Parts:
 ESP32
 
 
-The Progress for each week is being tracked in the LOG.md File
+The Progress for each week is being documented in the LOG.md File
