@@ -26,10 +26,10 @@ Parts:
 
 | Part | Status | on Webpage? | on LCD? |
 | --- | --- | --- | --- |
-| DHT11 | Integrated | Yes | No |
-| Water Level Sensor | Integrated | Yes | No |
+| DHT11 | Integrated | Yes | YeS |
+| Water Level Sensor | Integrated | Yes | Yes |
 | Water Atomizer | Integrated | N/A | N/A |
-| LCD | Integrated | N/A | N/A |
+| LCD | Integrated | N/A | Yes |
 
 
 To do List:
