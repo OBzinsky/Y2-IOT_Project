@@ -6,6 +6,7 @@ OB
 Project Idea:
 Smart humidifier with integrated wifi webpage to display data & set controls
 
+Progress for each week is being documented in the LOG.md File.
 
 Sensors:
 > DHT-11
@@ -19,8 +20,6 @@ Parts:
 >
 > ESP32
 
-
-The Progress for each week is being documented in the LOG.md File
 
 | Part | Status | on Webpage? | on LCD? |
 | --- | --- | --- | --- |
