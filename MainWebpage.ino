@@ -28,6 +28,8 @@
 
 void setupWaterLevelSensor();
 String getWaterLevel();
+void setupLCD();
+void updateLCD();
 
 #define DHTPIN 16         // Pin connected to the SIG wire of Grove DHT11
 #define DHTTYPE DHT11    // Telling the library you are using a DHT11
@@ -102,9 +104,10 @@ void handleNotFound() {
 }
 
 void setup(void) {
-
+  setupAtomizer();
   Serial.begin(115200);
   dht.begin(); // dht 11
+  setupLCD();  // LCD display
   setupWaterLevelSensor();
   WiFi.mode(WIFI_STA);
   WiFi.begin(ssid, password);
@@ -144,5 +147,7 @@ void setup(void) {
 void loop(void) {
 
   server.handleClient();
+  loopAtomizer();
+  updateLCD();
   delay(2);//allow the cpu to switch to other tasks
 }

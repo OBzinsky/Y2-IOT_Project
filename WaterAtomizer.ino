@@ -1,32 +1,48 @@
 /*
-  Demo code for grove  atomization.
-  Touch to start atomizing.
-  Last modified by he
-  by xiaohe
+  Toggle control for Grove Atomization on ESP32-WROOM
+  Press button once to turn ON, press again to turn OFF.
 */
-#define LED 34 // 
+#define LED 32
+#define ATOMIZER 25
+#define BUTTON 5
 
+bool atomizerOn = false;          // Starts OFF
+int buttonState = HIGH;           // Stable debounced state
+int lastButtonReading = HIGH;     // Previous raw reading
+unsigned long lastDebounceTime = 0;
+const unsigned long debounceDelay = 50;
 
-
-// the setup function runs once when you press reset or power the board
 void setupAtomizer() {
-    // initialize digital pin 13 as an output.
-    pinMode(35, OUTPUT);// Set A5 as OUTPUT
-    pinMode(5, INPUT); // Use digital pin 5 as output port
-    pinMode(34, OUTPUT);
+    pinMode(ATOMIZER, OUTPUT);
+    pinMode(LED, OUTPUT);
+    pinMode(BUTTON, INPUT_PULLUP); // Wire button between GPIO 5 and GND
+
+    // Ensure both atomizer and LED start OFF
+    digitalWrite(ATOMIZER, LOW);
+    digitalWrite(LED, LOW);
 }
 
-// the loop function runs over and over again forever
 void loopAtomizer() {
-    int D2Sig = digitalRead(5);// read pin 5 signal
-    if (D2Sig == 1)
-    {
-        /* code */
-        digitalWrite(35, HIGH);   // atomize
-        //digitalWrite(34, HIGH); // red or yellow leds turn on and off
-        delay(10000);              // wait for 10 seconds
-        digitalWrite(35, LOW);    // atomization stopped
-        digitalWrite(34, LOW);
+    int reading = digitalRead(BUTTON);
 
+    // Reset debounce timer if the signal flickers
+    if (reading != lastButtonReading) {
+        lastDebounceTime = millis();
     }
+
+    if ((millis() - lastDebounceTime) > debounceDelay) {
+        // Only act when the debounced state actually changes
+        if (reading != buttonState) {
+            buttonState = reading;
+
+            // Toggle ON/OFF when button is pressed (LOW)
+            if (buttonState == LOW) {
+                atomizerOn = !atomizerOn;
+                digitalWrite(ATOMIZER, atomizerOn ? HIGH : LOW);
+                digitalWrite(LED, atomizerOn ? HIGH : LOW);
+            }
+        }
+    }
+
+    lastButtonReading = reading;
 }
