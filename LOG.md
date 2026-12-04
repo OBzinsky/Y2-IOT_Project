@@ -28,4 +28,4 @@ Week 11:
 - Part 2: 
   - Initialised the LCD display to display temperature, humidity & the water level readings similarly to the webpage
   - Integrated the water atomizer module into the device.
-    - added a ON / OFF switch in the form of a button & yellow LED for the atomizer module
+   -added a ON / OFF switch in the form of a button & yellow LED for the atomizer module
