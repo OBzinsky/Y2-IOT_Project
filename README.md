@@ -27,3 +27,8 @@ The Progress for each week is being documented in the LOG.md File
 | LCD | Integrated | N/A | N/A |
 
 
+To do List:
+thingspeak
+atomizer module
+atomizer module functionality
+LCD display
