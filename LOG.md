@@ -9,10 +9,10 @@ Week 9:
 - 2x16 LCD screen part arrived
 - created the individual files for each sensor in their own .ino files
 - tested all sensors and parts individually
-- initially tried merging all code into 1 file but scrapped the task due to several problems 
+- began work on merging individual files into main
 
 Week 10:
-
+- Part 1 (Monday)
 - created the Github repository
 - combined the files into 1 folder & connected them from main via functions 
 - worked on integrating all the files starting from the base & water level sensor
