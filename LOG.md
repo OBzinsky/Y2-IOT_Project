@@ -20,12 +20,12 @@ Week 10:
 
 
 Week 11:
-- Part 1:
+- Part 1 (Monday):
   - Created and setup a ThingSpeak account and channels for later
   - Updated the Webpage and added Humidity (percentage %) & Water Level (Centimeter cm) readings to the table
   - Created a separate LCD file and began working and showing the Water Level reading on it.
 
-- Part 2: 
+- Part 2 (Friday): 
   - Initialised the LCD display to display temperature, humidity & the water level readings similarly to the webpage
   - Integrated the water atomizer module into the device.
    -added a ON / OFF switch in the form of a button & yellow LED for the atomizer module
