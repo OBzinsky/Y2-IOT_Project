@@ -8,13 +8,16 @@ Smart humidifier with integrated wifi webpage to display data & set controls
 
 
 Sensors:
-DHT-11
-water level sensor
-water atomizer
+> DHT-11
+> 
+> water level sensor
+> 
+> water atomizer
 
 Parts:
-2x16 LCD screen
-ESP32
+> 2x16 LCD screen
+>
+> ESP32
 
 
 The Progress for each week is being documented in the LOG.md File
@@ -28,7 +31,10 @@ The Progress for each week is being documented in the LOG.md File
 
 
 To do List:
-thingspeak
-atomizer module
-atomizer module functionality
-LCD display
+> thingspeak
+> 
+>atomizer module
+> 
+> atomizer module functionality
+> 
+>LCD display
