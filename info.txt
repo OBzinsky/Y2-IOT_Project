@@ -5,3 +5,6 @@ vcc to 3v3
 sda to gpio 21
 
 scl to gpio 22
+
+Booting:
+esp32 requires a wifi connection to a hotspot to progress the program

@@ -26,6 +26,11 @@
 #include <DFRobot_DHT11.h>
 #include "homepage.h"
 
+void setupWaterLevelSensor();
+String getWaterLevel();
+void setupLCD();
+void updateLCD();
+
 #define DHTPIN 16         // Pin connected to the SIG wire of Grove DHT11
 #define DHTTYPE DHT11    // Telling the library you are using a DHT11
 DHT dht(DHTPIN, DHTTYPE);
@@ -66,7 +71,7 @@ String getHumidity() {
 
 
 void handleRoot() {
-  String message = homePagePart1 + getTemp() + homePagePart2;
+  String message = homePagePart1 + getTemp() + homePagePart2 + getHumidity() + homePagePart3 + getWaterLevel() + homePagePart4;
   server.send(200, "text/html", message);
 }
 
@@ -76,6 +81,11 @@ void handleTemp() {
 
 void handleHumidity() {
   server.send(200, "text/plain", getHumidity());
+}
+
+// 
+void handleWaterLevel() {
+  server.send(200, "text/plain", getWaterLevel());
 }
 
 void handleNotFound() {
@@ -94,9 +104,11 @@ void handleNotFound() {
 }
 
 void setup(void) {
-
+  setupAtomizer();
   Serial.begin(115200);
-  dht.begin();
+  dht.begin(); // dht 11
+  setupLCD();  // LCD display
+  setupWaterLevelSensor();
   WiFi.mode(WIFI_STA);
   WiFi.begin(ssid, password);
   Serial.println("");
@@ -119,6 +131,7 @@ void setup(void) {
   server.on("/", handleRoot);
   server.on("/temp", handleTemp);
   server.on("/humidity", handleHumidity);
+  server.on("/water", handleWaterLevel);
   server.on("/inline", []() {
     server.send(200, "text/plain", "this works as well");
   });
@@ -134,5 +147,7 @@ void setup(void) {
 void loop(void) {
 
   server.handleClient();
+  loopAtomizer();
+  updateLCD();
   delay(2);//allow the cpu to switch to other tasks
 }

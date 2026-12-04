@@ -46,7 +46,8 @@ String homePagePart1 = F(R"=====(
   <h1> Smart Humidifier Data Display </h1> 
        
   <p>this Webpage displays the various types of data collected by the sensors on the esp32 chip.</p>
-  <p>Values are updated automatically every 3 seconds.</p> 
+  <p>Values are updated automatically every 3 seconds.</p>
+  <p>Note: DHT11 temperature values are to +2C accuracy<p>  
      
   <table> 
         <tr> 
@@ -61,29 +62,51 @@ String homePagePart1 = F(R"=====(
 
 // PART 2: Starts by closing the value cell and adding the unit cell
 String homePagePart2 = F(R"=====(</td> 
-          <td>Degree Cel</td> 
-        </tr>
-        <tr>
-          <td> GDHT11 - Humidity</td>
-          <td> ghhes </td>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <td> GWLS - Water Level</td>
-          <td> ghhses </td>
-          <td>Centimeter</td>
-        </tr>  
-      </table> 
-     </div> 
+        <td>Degree Cel</td> 
+      </tr>
+      <tr>
+        <td> GDHT11 - Humidity</td>
+        <td id="humidityValue">
+)=====");
+
+// PART 3: Closes Humidity cell, stops right inside Water Level value cell
+String homePagePart3 = F(R"=====(</td>
+        <td>Percentage</td>
+      </tr>
+      <tr>
+        <td> GWLS - Water Level</td>
+        <td id="waterValue">
+)=====");
+
+// PART 4: Closes Water Level cell, closes table, and runs auto-update script
+String homePagePart4 = F(R"=====(</td>
+        <td>Percentage</td>
+      </tr>  
+    </table> 
+  </div> 
 
 <p>G00475000@atu.ie -  2026 </p> 
   <script>
+    // Update Temperature
     setInterval(function() {
       fetch('/temp')
         .then(response => response.text())
         .then(data => {
           document.getElementById('tempValue').innerText = data;
         });
+    // Update Humidity
+  fetch('/humidity')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('humidityValue').innerText = data;
+        });
+      // Update Water Level
+      fetch('/water')
+        .then(response => response.text())
+        .then(data => { 
+          document.getElementById('waterValue').innerText = data; 
+        });
+    }
     }, 3000);
   </script>
  </body> 
