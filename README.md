@@ -25,7 +25,7 @@ Parts:
 | --- | --- | --- | --- |
 | DHT11 | Integrated | Yes | No |
 | Water Level Sensor | Integrated | Yes | No |
-| Water Atomizer | Not Integrated | N/A | N/A |
+| Water Atomizer | Integrated | N/A | N/A |
 | LCD | Integrated | N/A | N/A |
 
 
