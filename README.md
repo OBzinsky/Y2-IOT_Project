@@ -19,7 +19,7 @@ ESP32
 
 The Progress for each week is being documented in the LOG.md File
 
-| Header 1 | Header 2 | Header 3 |
+| DHT11 | Water Level Sensor | Water Atomizer |
 | --- | --- | --- |
 | Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
 | Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
