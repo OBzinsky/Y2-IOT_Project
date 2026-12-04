@@ -19,7 +19,11 @@ ESP32
 
 The Progress for each week is being documented in the LOG.md File
 
-| DHT11 | Water Level Sensor | Water Atomizer |
-| --- | --- | --- |
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
+| Part | Status | on Webpage? | on LCD? |
+| --- | --- | --- | --- |
+| DHT11 | Integrated | Yes | No |
+| Water Level Sensor | Integrated | Yes | No |
+| Water Atomizer | Not Integrated | N/A | N/A |
+| LCD | Integrated | N/A | N/A |
+
+
