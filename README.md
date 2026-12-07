@@ -3,8 +3,8 @@
 Year 2 Internet of things project.
 OB
 
-Project Idea:
-Smart humidifier with integrated wifi webpage to display data & set controls
+Project Topic:
+Smart humidifier with integrated WiFi webpage to display data
 
 <img width="472" height="596" alt="IMG_20261204_104723" src="https://github.com/user-attachments/assets/71cbb28f-72ba-4efb-9e23-3a97f7269b1a" />
 
@@ -12,14 +12,14 @@ Smart humidifier with integrated wifi webpage to display data & set controls
 Progress for each week is being documented in the LOG.md File.
 
 Sensors:
-> DHT-11
+> DHT-11 (digital)
 > 
-> water level sensor
+> water level sensor (digital)
 > 
-> water atomizer
+> water atomizer (output)
 
 Parts:
-> 2x16 LCD screen
+> 2x16 LCD screen (digital)
 >
 > ESP32
 
