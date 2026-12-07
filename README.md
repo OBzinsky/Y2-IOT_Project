@@ -36,4 +36,8 @@ To do List:
 > thingspeak
 > 
 > atomizer module functionality test
+>
+> Comment code intensively
+>
+> g
 
