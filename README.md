@@ -32,12 +32,10 @@ Parts:
 | LCD | Integrated | N/A | Yes |
 
 
-To do List:
-> thingspeak
-> 
+To do List: 
 > atomizer module functionality test
 >
 > Comment code intensively
 >
-> g
+
 
