@@ -24,12 +24,12 @@ Parts:
 > ESP32
 
 
-| Part | Status | on Webpage? | on LCD? |
-| --- | --- | --- | --- |
-| DHT11 | Integrated | Yes | YeS |
-| Water Level Sensor | Integrated | Yes | Yes |
-| Water Atomizer | Integrated | N/A | N/A |
-| LCD | Integrated | N/A | Yes |
+| Part | Status | on Webpage? | on LCD? | on ThingSpeak? |
+| --- | --- | --- | --- | --- |
+| DHT11 | Integrated | Yes | Yes | Yes |
+| Water Level Sensor | Integrated | Yes | Yes | Yes |
+| Water Atomizer | Integrated | Yes | Yes | Yes |
+| LCD | Integrated | N/A | N/A | N/A |
 
 
 To do List: 
