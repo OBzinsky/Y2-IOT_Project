@@ -15,7 +15,7 @@ void setupLCD() {
   lcd.setCursor(0, 0);
   lcd.print("Smart Humidifier");
   lcd.setCursor(0, 1);
-  lcd.print("Connecting WiFi");
+  lcd.print("Connecting to WiFi");
 }
 
 void updateLCD() {

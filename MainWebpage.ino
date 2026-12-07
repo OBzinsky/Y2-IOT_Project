@@ -24,6 +24,7 @@
 #include <ESPmDNS.h>
 #include <DHT.h>
 #include <DFRobot_DHT11.h>
+#include "ThingSpeak.h"
 #include "homepage.h"
 
 void setupWaterLevelSensor();
@@ -40,6 +41,14 @@ const char* ssid = "sand";
 const char* password = "9znt1234";
 
 WebServer server(80);
+
+unsigned long myChannelNumber = 3603761;
+const char* APIKEY = "626PSBN27HXY3HZO";
+
+WiFiClient tsClient;
+
+unsigned long lastThingSpeakTime = 0;
+const unsigned long thingSpeakInterval = 10000;
 
 //temp function to simulate temp sensor
 String getTemp() {
@@ -103,6 +112,31 @@ void handleNotFound() {
   server.send(404, "text/plain", message);
 }
 
+void sendToThingSpeak() { //helper function for thingspeak to not freeze the server
+  if (WiFi.status() != WL_CONNECTED) return;
+
+  float t = dht.readTemperature();
+  float h = dht.readHumidity();
+  float w = getWaterLevel().toFloat(); // water level reading string to number
+
+  // avoider for sending nan values
+  if(!isnan(t)) {
+    ThingSpeak.setField(1, t);
+  }
+  if (!isnan(h)) {
+    ThingSpeak.setField(2, h);
+  }
+  ThingSpeak.setField(3, w);
+
+  int status = ThingSpeak.writeFields(3603761, "626PSBN27HXY3HZO");
+
+  if (status == 200) {
+    Serial.println("ThingSpeak channel updated successfully.");
+  } else {
+    Serial.println("Failed to update ThingSpeak. HTTP error code" + String(status));
+  }
+}
+
 void setup(void) {
   setupAtomizer();
   Serial.begin(115200);
@@ -140,8 +174,8 @@ void setup(void) {
   server.begin();
   Serial.println("HTTP server started");
 
-
-  
+  //ThingSpeak Initialisation
+  ThingSpeak.begin(tsClient);  
 }
 
 void loop(void) {
@@ -149,5 +183,11 @@ void loop(void) {
   server.handleClient();
   loopAtomizer();
   updateLCD();
+  
+  if (millis() - lastThingSpeakTime >= thingSpeakInterval) {
+    lastThingSpeakTime = millis ();
+    sendToThingSpeak();
+  }
+
   delay(2);//allow the cpu to switch to other tasks
 }
