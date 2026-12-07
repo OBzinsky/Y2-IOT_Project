@@ -3,10 +3,13 @@
 Year 2 Internet of things project.
 OB
 
-Project Topic:
+**Project Topic:**
 Smart humidifier with integrated WiFi webpage to display data
 
 <img width="472" height="596" alt="IMG_20261204_104723" src="https://github.com/user-attachments/assets/71cbb28f-72ba-4efb-9e23-3a97f7269b1a" />
+
+<img width="472" height="596" alt="IMG_20261207_170000" src="https://github.com/user-attachments/assets/868a0470-0259-4339-aa3c-77bd90d98af4" />
+
 
 
 Progress for each week is being documented in the LOG.md File.
