@@ -35,8 +35,5 @@ Parts:
 To do List:
 > thingspeak
 > 
->atomizer module
-> 
-> atomizer module functionality
-> 
->LCD display
+> atomizer module functionality test
+
