@@ -5,10 +5,10 @@
 **Week 12:**
 - Part 1 (Monday):
   - Integrated ThingSpeak into the main code 
-  - Fixed ThingSpeak code to correctly update and display the values on the channels
+  - Successfully relayed sensor data to respective ThingSpeak channels on the website
 
 - Part 2 (Friday):
-  - ...
+  - Commented and reviewed the finished code to check understanding
 
 
 **Week 11:**
