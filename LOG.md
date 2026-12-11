@@ -1,14 +1,7 @@
 > [!NOTE]
 > Weeks of Progress are Sorted from newest to oldest
 
-Week 12:
-- Part 1 (Monday):
-  - Integrated ThingSpeak into main alongside the webpage
-  - successfully relayed sensor data to respective ThingSpeak channels
-    
-- Part 2 (Friday)
-  - Commented and studied the finished code to check understanding
-    
+
 Week 11:
 - Part 1 (Monday):
   - Created and setup a ThingSpeak account and channels for later
