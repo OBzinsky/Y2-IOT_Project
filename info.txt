@@ -8,3 +8,9 @@ scl to gpio 22
 
 Booting:
 esp32 requires a wifi connection to a hotspot to progress the program
+
+water level analog
+
+dht analog
+
+atomizer input
