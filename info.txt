@@ -14,3 +14,24 @@ water level analog
 dht analog
 
 atomizer input
+
+Arduino Libraries:
+ArduinoHttpclient
+
+arduinodebugutils
+
+arduino 32p32 ota
+
+adafruit unified sensor
+
+DFRobot_DHT11
+
+DHT kxn
+
+DHT sensor Library
+
+Grove LCD RGB Backlight
+
+Makerlabvn_I2C_Motor
+
+Thingspeak
